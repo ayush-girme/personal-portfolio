@@ -1,46 +1,100 @@
-
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Ayush's Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayush Girme</title>
+  <meta name="description" content="Ayush Girme — Electronics diploma student building applied AI: multi-agent systems, MCP tools and automations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Ayush</h1>
-        <p>Student • Developer • Explorer</p>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html">Ayush Girme<span>Applied AI builder</span></a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
         <a href="about.html">About</a>
         <a href="projects.html">Projects</a>
+        <a href="writing.html">Writing</a>
         <a href="contact.html">Contact</a>
-    </nav>
+      </nav>
+    </div>
+  </header>
 
-    <main>
-        <h2>Welcome to my portfolio</h2>
-        <p>Hi, I’m Ayush — a student passionate about technology, learning, and building meaningful projects. I’m currently exploring AI, software development, and open source.</p>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Mumbai, India</p>
+      <h1>I build applied AI that does real work.</h1>
+      <p class="lede">Hi, I'm Ayush — an Electronics diploma student building multi-agent systems, MCP tools and automations. Currently finishing SWAYAM, an AI project manager for small teams.</p>
+      <div class="btns">
+        <a class="btn primary" href="projects.html">See my projects</a>
+        <a class="btn ghost" href="contact.html">Get in touch</a>
+      </div>
+    </section>
 
-        <h2>Skills & Interests</h2>
+    <section>
+      <div class="now">
+        <h2>Now</h2>
         <ul>
-            <li>Artificial Intelligence</li>
-            <li>Web Development</li>
-            <li>Open Source</li>
-            <li>Learning New Technologies</li>
+          <li>Wrapping up <strong>SWAYAM</strong> — demo video and a two-part write-up.</li>
+          <li>Growing <strong>AI Builders Guild</strong>, a Discord community I co-run.</li>
+          <li>Planning a direct second-year BTech in an AI-related branch after my diploma (2027).</li>
         </ul>
+        <p class="small">Updated December 2026</p>
+      </div>
+    </section>
 
-        <h2>Find me online</h2>
-        <ul>
-            <li><a href="https://github.com/ayush-girme">https://github.com/ayush-girme</a></li>
-            <li><a href="https://linkedin.com/in/ayushgirme">https://linkedin.com/in/ayushgirme</a></li>
-        </ul>
-    </main>
+    <section>
+      <h2>Featured work</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-top"><h3>SWAYAM</h3><span class="year">2026</span></div>
+          <p>An AI project manager: Claude Desktop connected to Notion and GitHub through a Python MCP server.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">MCP</span><span class="tag">Notion</span></div>
+        </div>
+        <div class="card">
+          <div class="card-top"><h3>Clinical Copilot</h3><span class="year">2026</span></div>
+          <p>AI clinical transcription app built with a collaborator, live at dgwin.in.</p>
+          <div class="tags"><span class="tag">LLMs</span><span class="tag">Speech</span><span class="tag">Web</span></div>
+        </div>
+        <div class="card">
+          <div class="card-top"><h3>Hermes</h3><span class="year">2026</span></div>
+          <p>Multi-agent orchestration for cold-chain IoT logistics, with its own landing page.</p>
+          <div class="tags"><span class="tag">Multi-agent</span><span class="tag">IoT</span></div>
+        </div>
+        <div class="card">
+          <div class="card-top"><h3>AI News → Medium</h3><span class="year">2026</span></div>
+          <p>An automation that turns AI news into a blog draft every two days, running on Google Apps Script.</p>
+          <div class="tags"><span class="tag">n8n</span><span class="tag">Apps Script</span></div>
+        </div>
+      </div>
+      <p style="margin-top:22px"><a class="more" href="projects.html">All projects</a></p>
+    </section>
 
-    <footer>
-        © 2025 Ayush Girme • Built with 💻 and ☕
-    </footer>
+    <section>
+      <h2>What I work with</h2>
+      <dl class="rows">
+        <div><dt>AI</dt><dd>LLM apps, multi-agent systems, MCP servers, prompt design</dd></div>
+        <div><dt>Languages</dt><dd>Python, C++, JavaScript, SQL, HTML/CSS</dd></div>
+        <div><dt>Tools</dt><dd>Claude, n8n, Google Apps Script, Notion API, GitHub</dd></div>
+        <div><dt>Hardware</dt><dd>IoT, sensors, electronics fundamentals</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Ayush Girme</span>
+      <div>
+        <a href="https://github.com/ayush-girme">GitHub</a>
+        <a href="https://linkedin.com/in/ayushgirme">LinkedIn</a>
+        <a href="https://medium.com/@ayush.girme">Medium</a>
+        <a href="mailto:ayush.girme@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
